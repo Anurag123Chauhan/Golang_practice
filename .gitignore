@@ -1,0 +1,41 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build folders
+/bin/
+/build/
+/dist/
+/out/
+
+# Coverage and profiling
+coverage.out
+*.cover
+*.cov
+*.prof
+
+# Dependency directory (remove if you commit vendor/)
+vendor/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*~
+*.iml
+
+# OS files
+.DS_Store
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-
